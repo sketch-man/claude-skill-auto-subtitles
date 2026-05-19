@@ -1,6 +1,6 @@
 # 🎬 Auto-Subtitles — Claude Code Skill
 
-![preview](./examples/preview.gif)
+
 
 > Авто-субтитры из голоса для любого вертикального/горизонтального/квадратного видео. Whisper → smart-chunks → прожиг с твоим шрифтом и плашкой. Одной командой.
 

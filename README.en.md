@@ -1,6 +1,6 @@
 # 🎬 Auto-Subtitles — Claude Code Skill
 
-![preview](./examples/preview.gif)
+
 
 > Voice-driven hardcoded subtitles for any vertical / horizontal / square video. Whisper → smart-chunks → burn-in with your font and brand plate. One command.
 
